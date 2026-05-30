@@ -1,0 +1,61 @@
+/* Стилізація заголовків */
+h2 {
+    color: #2c3e50;
+    margin-top: 25px;
+}
+
+h3 {
+    color: #16a085;
+    margin-top: 20px;
+}
+
+/* Маркований список */
+.custom-list {
+    list-style-type: square; /* Квадратні маркери */
+    padding-left: 25px;
+    margin: 15px 0;
+}
+
+.custom-list li {
+    padding: 5px 0;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Посилання з ефектами при наведенні (:hover) */
+.styled-link {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 1px dashed #3498db;
+    transition: all 0.3s ease; /* Плавний перехід */
+}
+
+.styled-link:hover {
+    color: #e74c3c;
+    border-bottom: 1px solid #e74c3c;
+    padding-left: 5px; /* Ефект зміщення при наведенні */
+}
+
+/* Контейнер для зображення та саме зображення */
+.image-wrapper {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.responsive-img {
+    max-width: 100%;
+    height: auto;
+    border: 3px solid #bdc3c7; /* Рамка */
+    border-radius: 6px; /* Закруглення кутів */
+    padding: 5px; /* Поля між рамкою і картинкою */
+    background-color: #fff;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Ефект при наведенні на зображення */
+.responsive-img:hover {
+    transform: scale(1.02); /* Легке збільшення */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15); /* Тінь, що з'являється */
+    border-color: #16a085;
+}
